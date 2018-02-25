@@ -21,7 +21,6 @@ Code name for Java SE 8 is Spider.
   
  Mains References:
  * [Difference between J7 and J8](http://www.differencebetween.net/technology/difference-between-java-7-and-java-8/)
- * http://www.oracle.com/technetwork/java/javase/8-whats-new-2157071.html
- * https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html
- * https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html
- * https://leanpub.com/whatsnewinjava8/read
+ * [Oracle - whats new](http://www.oracle.com/technetwork/java/javase/8-whats-new-2157071.html)
+ * [Oracle - Tutorial Lambda Expression](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
+ * [Whats news in J8](https://leanpub.com/whatsnewinjava8/read)
