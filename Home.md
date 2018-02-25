@@ -1,7 +1,6 @@
 Welcome to the JavaVersionUpdate wiki!
 
-This project shows some updates in J8.
-Code name for Java SE 8 is Spider.
+This project shows some updates in J8, the Spider.
  
   - New JavaScript Engine, Nashorn
   - New Date and Time API
